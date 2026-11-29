@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: November 28, 2026
+# 🚀 Daily Tech Pulse: November 29, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,14 +13,14 @@
 
 ---
 ## Quantum Updates
-* **[QuTech Coordinates €47.5 Million ($52 Million USD) European Quantum Internet Alliance Phase to Build Full-Stack Prototype](https://quantumcomputingreport.com/qutech-coordinates-e47-5-million-52-million-usd-european-quantum-internet-alliance-phase-to-build-full-stack-prototype/)** 
-  _Sat, 28 Nov 2026 02:40:53 +0000_
+* **[Qedma, IBM, RIKEN, and BlueQubit Resolve Prethermal Floquet Dynamics on 74 Qubits Beyond Classical Convergence Limits](https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits/)** 
+  _Sun, 29 Nov 2026 02:21:34 +0000_
 
-* **[Dutch HAIQ Consortium Awarded €7.4 Million ($8.1 Million USD) NWO Grant to Combine Human Intuition and AI for Quantum Control and Circuit Optimization](https://quantumcomputingreport.com/dutch-haiq-consortium-awarded-e7-4-million-8-1-million-usd-nwo-grant-to-combine-human-intuition-and-ai-for-quantum-control-and-circuit-optimization/)** 
-  _Sat, 28 Nov 2026 02:33:50 +0000_
+* **[Duke, Virginia Tech, IonQ, BlueQubit, and Caltech Probe Holographic Backreaction and Wormhole Signatures on Trapped-Ion Hardware](https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware/)** 
+  _Sun, 29 Nov 2026 02:07:46 +0000_
 
-* **[TU Delft Demonstrates First Hybrid HPC-Quantum Workflow Linking DelftBlue Supercomputer and Tuna-17 Processor](https://quantumcomputingreport.com/tu-delft-demonstrates-first-hybrid-hpc-quantum-workflow-linking-delftblue-supercomputer-and-tuna-17-processor/)** 
-  _Sat, 28 Nov 2026 02:19:12 +0000_
+* **[BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program](https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/)** 
+  _Sun, 29 Nov 2026 01:54:04 +0000_
 
 * **[Quantum Computing 101: Can a Cat be Alive and Dead at The Same Time?](https://thequantuminsider.com/2026/11/27/quantum-computing-101-can-a-cat-be-alive-and-dead-at-the-same-time/)** 
   _Fri, 27 Nov 2026 16:51:24 +0000_
