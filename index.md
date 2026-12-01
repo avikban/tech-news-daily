@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: November 30, 2026
+# 🚀 Daily Tech Pulse: December 01, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities](https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/)** 
-  _Mon, 30 Nov 2026 01:29:30 +0000_
+* **[Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices](https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/)** 
+  _Tue, 01 Dec 2026 05:20:23 +0000_
 
-* **[USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit Qubits](https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits/)** 
-  _Sun, 29 Nov 2026 04:05:24 +0000_
+* **[UC Merced and MERL Extract Ground- and Excited-State Spin Energies Using Constant-Depth Trotter Circuits on IBM QPUs](https://quantumcomputingreport.com/uc-merced-and-merl-extract-ground-and-excited-state-spin-energies-using-constant-depth-trotter-circuits-on-ibm-qpus/)** 
+  _Tue, 01 Dec 2026 02:22:29 +0000_
 
-* **[University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transmon Measurement Times by 40%](https://quantumcomputingreport.com/university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-cut-transmon-measurement-times-by-40/)** 
-  _Sun, 29 Nov 2026 03:57:04 +0000_
+* **[Team Qumbia Wins IBM QDC 2026 Developer Challenge Using Q-CTRL Fire Opal Error Suppression](https://quantumcomputingreport.com/team-qumbia-wins-ibm-qdc-2026-developer-challenge-using-q-ctrl-fire-opal-error-suppression/)** 
+  _Tue, 01 Dec 2026 01:54:20 +0000_
 
-* **[Gyeonggi Province Holds Forum on Quantum and Semiconductor Industry Cooperation](https://thequantuminsider.com/2026/11/27/gyeonggi-province-quantum-industry-development-forum/)** 
-  _Fri, 27 Nov 2026 16:07:06 +0000_
+* **[Atom Computing Deploys NVIDIA-Powered AI Agent for Quantum Hardware Development](https://thequantuminsider.com/2026/12/01/atom-computing-deploys-nvidia-ai-agent-quantum-hardware-development/)** 
+  _Tue, 01 Dec 2026 11:28:54 +0000_
 
-* **[Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million](https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/)** 
-  _Fri, 27 Nov 2026 15:13:24 +0000_
+* **[Infleqtion to Install Neutral-Atom Quantum Computer at NVIDIA Research Center](https://thequantuminsider.com/2026/12/01/infleqtion-install-neutral-atom-quantum-computer-nvidia-research-center/)** 
+  _Tue, 01 Dec 2026 11:19:45 +0000_
 
-* **[Guest Post: The Encryption Upgrade Needs a Backup Plan](https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan/)** 
-  _Fri, 27 Nov 2026 13:27:38 +0000_
+* **[NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing](https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/)** 
+  _Tue, 01 Dec 2026 11:13:08 +0000_
 
 ---
