@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 02, 2026
+# 🚀 Daily Tech Pulse: December 03, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[Quantinuum Demonstrates Real-Time GPU-Decoded Universal Fault-Tolerant Computation on 98-Qubit Helios Processor](https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/)** 
-  _Wed, 02 Dec 2026 17:27:51 +0000_
+* **[ULB and University of Gdańsk Researchers Prove Coherent-Attack Security for One-Sided DI-QKD Down to 50.1% Detection Efficiency](https://quantumcomputingreport.com/ulb-and-university-of-gdansk-researchers-prove-coherent-attack-security-for-one-sided-di-qkd-down-to-50-1-detection-efficiency/)** 
+  _Thu, 03 Dec 2026 19:18:27 +0000_
 
-* **[Haiqu Launches Orqid Toolkit and Open QECX Exchange Standard for Early Fault-Tolerant Quantum Applications Research](https://quantumcomputingreport.com/haiqu-launches-orqid-toolkit-and-open-qecx-exchange-standard-for-early-fault-tolerant-quantum-applications-research/)** 
-  _Wed, 02 Dec 2026 16:42:04 +0000_
+* **[ICFO, LuxQuanta, and University of Valladolid Researchers Accelerate Finite-Size QKD Security Proofs via Conic Optimization](https://quantumcomputingreport.com/icfo-luxquanta-and-university-of-valladolid-researchers-accelerate-finite-size-qkd-security-proofs-via-conic-optimization/)** 
+  _Thu, 03 Dec 2026 19:13:27 +0000_
 
-* **[Allianz CXTT, Multiverse Computing, and IQM Benchmark Unsupervised Quantum Kernels on Real Malware Traffic](https://quantumcomputingreport.com/allianz-cxtt-multiverse-computing-and-iqm-benchmark-unsupervised-quantum-kernels-on-real-malware-traffic/)** 
-  _Wed, 02 Dec 2026 06:50:08 +0000_
+* **[Falqon Systems Launches Falqon 5000 Series MDI-QKD Infrastructure with Forschungszentrum Jülich as Launch Customer](https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer/)** 
+  _Thu, 03 Dec 2026 19:02:07 +0000_
 
-* **[NSA Urges National Security Systems to Accelerate Post-Quantum Cryptography Migration](https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/)** 
-  _Wed, 02 Dec 2026 17:09:20 +0000_
+* **[Guest Post: Banks Are Already Deciding Which Customer Data Will Remain Private in the Quantum Era](https://thequantuminsider.com/2026/12/03/banks-prepare-customer-data-quantum-computing-risks/)** 
+  _Thu, 03 Dec 2026 14:35:12 +0000_
 
-* **[Haiqu Launches Orqid, an End-to-End Toolkit for Early Fault-Tolerant Quantum Applications Research](https://thequantuminsider.com/2026/12/02/haiqu-launches-orqid-an-end-to-end-toolkit-for-early-fault-tolerant-quantum-applications-research/)** 
-  _Wed, 02 Dec 2026 14:18:46 +0000_
+* **[ParityQC And Partners Launch CoPaNA Project in Innsbruck](https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck/)** 
+  _Thu, 03 Dec 2026 14:02:05 +0000_
 
-* **[BTQ CEO Calls for Crypto-Agile Hardware and Networks Following CIRG Assessment](https://thequantuminsider.com/2026/12/02/btq-crypto-agile-hardware-networks/)** 
-  _Wed, 02 Dec 2026 13:48:44 +0000_
+* **[IonQ and C-DAC Sign MoU to Explore Quantum Computing in India](https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/)** 
+  _Thu, 03 Dec 2026 12:43:28 +0000_
 
 ---
