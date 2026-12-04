@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 03, 2026
+# 🚀 Daily Tech Pulse: December 04, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[ULB and University of Gdańsk Researchers Prove Coherent-Attack Security for One-Sided DI-QKD Down to 50.1% Detection Efficiency](https://quantumcomputingreport.com/ulb-and-university-of-gdansk-researchers-prove-coherent-attack-security-for-one-sided-di-qkd-down-to-50-1-detection-efficiency/)** 
-  _Thu, 03 Dec 2026 19:18:27 +0000_
+* **[Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Production Capacity by 5×](https://quantumcomputingreport.com/silent-waves-raises-e8-million-8-65-million-usd-to-expand-cryogenic-quantum-amplifier-production-capacity-by-5x/)** 
+  _Fri, 04 Dec 2026 04:03:00 +0000_
 
-* **[ICFO, LuxQuanta, and University of Valladolid Researchers Accelerate Finite-Size QKD Security Proofs via Conic Optimization](https://quantumcomputingreport.com/icfo-luxquanta-and-university-of-valladolid-researchers-accelerate-finite-size-qkd-security-proofs-via-conic-optimization/)** 
-  _Thu, 03 Dec 2026 19:13:27 +0000_
+* **[DevCo Partners Raises €1.1 Billion (1.19 Billion USD) Continuation Fund to Back Bluefors Expansion](https://quantumcomputingreport.com/devco-partners-raises-e1-1-billion-1-19-billion-usd-continuation-fund-to-back-bluefors-expansion/)** 
+  _Fri, 04 Dec 2026 03:49:38 +0000_
 
-* **[Falqon Systems Launches Falqon 5000 Series MDI-QKD Infrastructure with Forschungszentrum Jülich as Launch Customer](https://quantumcomputingreport.com/falqon-systems-launches-falqon-5000-series-mdi-qkd-infrastructure-with-forschungszentrum-julich-as-launch-customer/)** 
-  _Thu, 03 Dec 2026 19:02:07 +0000_
+* **[Bluefors Integrates YQuantum 12-Channel Cryogenic Filter Arrays into Quantum I/O Wiring](https://quantumcomputingreport.com/bluefors-integrates-yquantum-12-channel-cryogenic-filter-arrays-into-quantum-i-o-wiring/)** 
+  _Fri, 04 Dec 2026 03:13:53 +0000_
 
-* **[Guest Post: Banks Are Already Deciding Which Customer Data Will Remain Private in the Quantum Era](https://thequantuminsider.com/2026/12/03/banks-prepare-customer-data-quantum-computing-risks/)** 
-  _Thu, 03 Dec 2026 14:35:12 +0000_
+* **[VTT Is Building a €500 Million Chip and Quantum Hub in Finland](https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/)** 
+  _Fri, 04 Dec 2026 10:30:36 +0000_
 
-* **[ParityQC And Partners Launch CoPaNA Project in Innsbruck](https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck/)** 
-  _Thu, 03 Dec 2026 14:02:05 +0000_
+* **[PQShield Opens Early Access to PQInsight for PQC Readiness Assessments](https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness/)** 
+  _Fri, 04 Dec 2026 09:56:20 +0000_
 
-* **[IonQ and C-DAC Sign MoU to Explore Quantum Computing in India](https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/)** 
-  _Thu, 03 Dec 2026 12:43:28 +0000_
+* **[Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it](https://thequantuminsider.com/2026/12/04/why-quantum-washing-is-a-procurement-risk-and-how-to-spot-it/)** 
+  _Fri, 04 Dec 2026 09:34:34 +0000_
 
 ---
