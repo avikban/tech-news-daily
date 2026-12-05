@@ -1,34 +1,34 @@
-# 🚀 Daily Tech Pulse: December 04, 2026
+# 🚀 Daily Tech Pulse: December 05, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
+* **[The Future of Transistor Wires Is the Topological Conductor](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors)** 
+  _Fri, 04 Dec 2026 18:00:01 +0000_
+
 * **[Glenn Zorpette: The Editor Who Went to See for Himself](https://spectrum.ieee.org/glenn-zorpette-retires)** 
   _Tue, 01 Dec 2026 14:00:01 +0000_
 
 * **[Z2RAM Claims SRAM Memory Speeds at Much Greater Density](https://spectrum.ieee.org/sram-memory-z2ram)** 
   _Sat, 21 Nov 2026 14:00:02 +0000_
 
-* **[Advanced Metrology for Defect Detection, Tool Health, and Semiconductor Yield Enhancement](https://event.on24.com/wcc/mr/7058967/655F0A675F5C3415546D597247025DA8?utm_source=evident122&utm_medium=IEEE&utm_campaign=series1)** 
-  _Mon, 16 Nov 2026 11:00:03 +0000_
-
 ---
 ## Quantum Updates
-* **[Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Production Capacity by 5×](https://quantumcomputingreport.com/silent-waves-raises-e8-million-8-65-million-usd-to-expand-cryogenic-quantum-amplifier-production-capacity-by-5x/)** 
-  _Fri, 04 Dec 2026 04:03:00 +0000_
+* **[IBM Research Cuts Logical Qubit and Toffoli Gate Costs by Over 50% for Structured Integer Factoring](https://quantumcomputingreport.com/ibm-research-cuts-logical-qubit-and-toffoli-gate-costs-by-over-50-for-structured-integer-factoring/)** 
+  _Sat, 05 Dec 2026 04:43:31 +0000_
 
-* **[DevCo Partners Raises €1.1 Billion (1.19 Billion USD) Continuation Fund to Back Bluefors Expansion](https://quantumcomputingreport.com/devco-partners-raises-e1-1-billion-1-19-billion-usd-continuation-fund-to-back-bluefors-expansion/)** 
-  _Fri, 04 Dec 2026 03:49:38 +0000_
+* **[Cornell and Harvard Demonstrate Quantum Displacement Sensing Inside a Superconducting Cavity Exceeding 1,000 Thermal Photons](https://quantumcomputingreport.com/cornell-and-harvard-demonstrate-quantum-displacement-sensing-inside-a-superconducting-cavity-exceeding-1000-thermal-photons/)** 
+  _Sat, 05 Dec 2026 04:33:03 +0000_
 
-* **[Bluefors Integrates YQuantum 12-Channel Cryogenic Filter Arrays into Quantum I/O Wiring](https://quantumcomputingreport.com/bluefors-integrates-yquantum-12-channel-cryogenic-filter-arrays-into-quantum-i-o-wiring/)** 
-  _Fri, 04 Dec 2026 03:13:53 +0000_
+* **[VTT and IQM Commission 150-Qubit Superconducting Quantum Computer in Espoo](https://quantumcomputingreport.com/vtt-and-iqm-commission-150-qubit-superconducting-quantum-computer-in-espoo/)** 
+  _Sat, 05 Dec 2026 03:57:19 +0000_
 
-* **[VTT Is Building a €500 Million Chip and Quantum Hub in Finland](https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/)** 
-  _Fri, 04 Dec 2026 10:30:36 +0000_
+* **[Abu Dhabi Launches Government Post-Quantum Security Readiness Programme](https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/)** 
+  _Fri, 04 Dec 2026 18:29:09 +0000_
 
-* **[PQShield Opens Early Access to PQInsight for PQC Readiness Assessments](https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness/)** 
-  _Fri, 04 Dec 2026 09:56:20 +0000_
+* **[Florida State University Opens Quantum Networking Testbed](https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/)** 
+  _Fri, 04 Dec 2026 15:26:56 +0000_
 
-* **[Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it](https://thequantuminsider.com/2026/12/04/why-quantum-washing-is-a-procurement-risk-and-how-to-spot-it/)** 
-  _Fri, 04 Dec 2026 09:34:34 +0000_
+* **[Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors](https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/)** 
+  _Fri, 04 Dec 2026 14:13:45 +0000_
 
 ---
