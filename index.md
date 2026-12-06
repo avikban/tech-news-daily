@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 05, 2026
+# 🚀 Daily Tech Pulse: December 06, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[IBM Research Cuts Logical Qubit and Toffoli Gate Costs by Over 50% for Structured Integer Factoring](https://quantumcomputingreport.com/ibm-research-cuts-logical-qubit-and-toffoli-gate-costs-by-over-50-for-structured-integer-factoring/)** 
-  _Sat, 05 Dec 2026 04:43:31 +0000_
+* **[Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane](https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/)** 
+  _Sun, 06 Dec 2026 02:11:21 +0000_
 
-* **[Cornell and Harvard Demonstrate Quantum Displacement Sensing Inside a Superconducting Cavity Exceeding 1,000 Thermal Photons](https://quantumcomputingreport.com/cornell-and-harvard-demonstrate-quantum-displacement-sensing-inside-a-superconducting-cavity-exceeding-1000-thermal-photons/)** 
-  _Sat, 05 Dec 2026 04:33:03 +0000_
+* **[planqc Announces First Stage of Series B Financing Co-Led by Scaleup Europe Fund, Artal Group, and Firgun Ventures](https://quantumcomputingreport.com/planqc-announces-first-stage-of-series-b-financing-co-led-by-scaleup-europe-fund-artal-group-and-firgun-ventures/)** 
+  _Sun, 06 Dec 2026 01:52:10 +0000_
 
-* **[VTT and IQM Commission 150-Qubit Superconducting Quantum Computer in Espoo](https://quantumcomputingreport.com/vtt-and-iqm-commission-150-qubit-superconducting-quantum-computer-in-espoo/)** 
-  _Sat, 05 Dec 2026 03:57:19 +0000_
+* **[Quantum Motion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Deploy Next-Generation Silicon Spin Quantum Computer at NQCC](https://quantumcomputingreport.com/quantum-motion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-deploy-next-generation-silicon-spin-quantum-computer-at-nqcc/)** 
+  _Sun, 06 Dec 2026 01:37:18 +0000_
 
-* **[Abu Dhabi Launches Government Post-Quantum Security Readiness Programme](https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/)** 
-  _Fri, 04 Dec 2026 18:29:09 +0000_
+* **[UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers](https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/)** 
+  _Sat, 05 Dec 2026 15:44:43 +0000_
 
-* **[Florida State University Opens Quantum Networking Testbed](https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/)** 
-  _Fri, 04 Dec 2026 15:26:56 +0000_
+* **[Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million](https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/)** 
+  _Sat, 05 Dec 2026 15:39:11 +0000_
 
-* **[Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors](https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/)** 
-  _Fri, 04 Dec 2026 14:13:45 +0000_
+* **[OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms](https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/)** 
+  _Sat, 05 Dec 2026 15:26:51 +0000_
 
 ---
