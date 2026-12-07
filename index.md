@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 06, 2026
+# 🚀 Daily Tech Pulse: December 07, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane](https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/)** 
-  _Sun, 06 Dec 2026 02:11:21 +0000_
+* **[IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC](https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc/)** 
+  _Mon, 07 Dec 2026 00:48:25 +0000_
 
-* **[planqc Announces First Stage of Series B Financing Co-Led by Scaleup Europe Fund, Artal Group, and Firgun Ventures](https://quantumcomputingreport.com/planqc-announces-first-stage-of-series-b-financing-co-led-by-scaleup-europe-fund-artal-group-and-firgun-ventures/)** 
-  _Sun, 06 Dec 2026 01:52:10 +0000_
+* **[Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System](https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system/)** 
+  _Mon, 07 Dec 2026 00:28:47 +0000_
 
-* **[Quantum Motion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Deploy Next-Generation Silicon Spin Quantum Computer at NQCC](https://quantumcomputingreport.com/quantum-motion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-deploy-next-generation-silicon-spin-quantum-computer-at-nqcc/)** 
-  _Sun, 06 Dec 2026 01:37:18 +0000_
+* **[Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish Agency for Enterprise Development for Hybrid QKD-PQC System](https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/)** 
+  _Sun, 06 Dec 2026 04:51:33 +0000_
+
+* **[UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing](https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/)** 
+  _Sun, 06 Dec 2026 09:31:34 +0000_
 
 * **[UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers](https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/)** 
   _Sat, 05 Dec 2026 15:44:43 +0000_
 
 * **[Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million](https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/)** 
   _Sat, 05 Dec 2026 15:39:11 +0000_
-
-* **[OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms](https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/)** 
-  _Sat, 05 Dec 2026 15:26:51 +0000_
 
 ---
