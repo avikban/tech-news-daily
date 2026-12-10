@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 09, 2026
+# 🚀 Daily Tech Pulse: December 10, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[Simon Fraser, Waterloo, and McMaster Researchers Model Thin-Film Lithium Niobate Photonic Chip for Hybrid Quantum Networking](https://quantumcomputingreport.com/simon-fraser-waterloo-and-mcmaster-researchers-model-thin-film-lithium-niobate-photonic-chip-for-hybrid-quantum-networking/)** 
-  _Wed, 09 Dec 2026 04:45:22 +0000_
+* **[Quantum Machines Launches Quanta Agentic AI System for Autonomous Quantum Processor Bring-Up and Calibration](https://quantumcomputingreport.com/quantum-machines-launches-quanta-agentic-ai-system-for-autonomous-quantum-processor-bring-up-and-calibration/)** 
+  _Thu, 10 Dec 2026 05:37:36 +0000_
 
-* **[QT Sense and DeepCyte Partner to Combine Nanodiamond Quantum Sensing and Single-Cell Metabolomics for Drug Toxicity Screening](https://quantumcomputingreport.com/qt-sense-and-deepcyte-partner-to-combine-nanodiamond-quantum-sensing-and-single-cell-metabolomics-for-drug-toxicity-screening/)** 
-  _Wed, 09 Dec 2026 04:27:58 +0000_
+* **[Quantum Machines Releases Open-Source QUAM and QUAlibrate Framework to Automate Silicon Spin-Qubit Tune-Up and Calibration](https://quantumcomputingreport.com/quantum-machines-releases-open-source-quam-and-qualibrate-framework-to-automate-silicon-spin-qubit-tune-up-and-calibration/)** 
+  _Thu, 10 Dec 2026 05:31:42 +0000_
 
-* **[D-Wave Agrees to Acquire Defense Engineering Contractor Davidson Technologies to Expand U.S. National Security Business](https://quantumcomputingreport.com/d-wave-agrees-to-acquire-defense-engineering-contractor-davidson-technologies-to-expand-u-s-national-security-business/)** 
-  _Wed, 09 Dec 2026 04:20:03 +0000_
+* **[QuSecure Outlines Crypto-Agile Migration Architecture Following NSA PQC Advisory and Accelerated 2027 AI Lab Timelines](https://quantumcomputingreport.com/qusecure-outlines-crypto-agile-migration-architecture-following-nsa-pqc-advisory-and-accelerated-2027-ai-lab-timelines/)** 
+  _Thu, 10 Dec 2026 04:50:34 +0000_
 
-* **[Parade of Champions: The Elemental Teams Competing for the Qubit Cup](https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup/)** 
-  _Tue, 08 Dec 2026 21:04:32 +0000_
+* **[Phantom Photonics Develops Quantum Sensors for Underwater Detection](https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection/)** 
+  _Thu, 10 Dec 2026 11:25:27 +0000_
 
-* **[EeroQ Announces 2026 Tapeout of Largest Quantum Computing Architecture](https://thequantuminsider.com/2026/12/08/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture/)** 
-  _Tue, 08 Dec 2026 19:02:18 +0000_
+* **[SEALSQ and Texas Instruments Sign Long-Term Technology Agreements](https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements/)** 
+  _Thu, 10 Dec 2026 10:56:33 +0000_
 
-* **[QuEra Joins Wellcome Leap’s $40 Million Quantum for Bio 2.0 Programme](https://thequantuminsider.com/2026/12/08/quera-wellcome-leap-40-million-quantum-for-bio-2-programme/)** 
-  _Tue, 08 Dec 2026 18:17:22 +0000_
+* **[BT, Telefónica Germany and Vodafone Explore Quantum Computing with GSMA Foundry and QCentroid](https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/)** 
+  _Thu, 10 Dec 2026 10:50:24 +0000_
 
 ---
