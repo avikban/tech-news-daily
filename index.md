@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 10, 2026
+# 🚀 Daily Tech Pulse: December 11, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[Quantum Machines Launches Quanta Agentic AI System for Autonomous Quantum Processor Bring-Up and Calibration](https://quantumcomputingreport.com/quantum-machines-launches-quanta-agentic-ai-system-for-autonomous-quantum-processor-bring-up-and-calibration/)** 
-  _Thu, 10 Dec 2026 05:37:36 +0000_
+* **[Universal Quantum Joins NEDO-Backed Advanced Packaging Project in Japan With Kyocera and AIST](https://quantumcomputingreport.com/universal-quantum-joins-nedo-backed-advanced-packaging-project-in-japan-with-kyocera-and-aist/)** 
+  _Fri, 11 Dec 2026 04:02:39 +0000_
 
-* **[Quantum Machines Releases Open-Source QUAM and QUAlibrate Framework to Automate Silicon Spin-Qubit Tune-Up and Calibration](https://quantumcomputingreport.com/quantum-machines-releases-open-source-quam-and-qualibrate-framework-to-automate-silicon-spin-qubit-tune-up-and-calibration/)** 
-  _Thu, 10 Dec 2026 05:31:42 +0000_
+* **[IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade](https://quantumcomputingreport.com/ibm-projects-nearly-5-billion-annual-quantum-book-of-business-by-2030-and-30-billion-revenue-potential-within-a-decade/)** 
+  _Fri, 11 Dec 2026 03:54:59 +0000_
 
-* **[QuSecure Outlines Crypto-Agile Migration Architecture Following NSA PQC Advisory and Accelerated 2027 AI Lab Timelines](https://quantumcomputingreport.com/qusecure-outlines-crypto-agile-migration-architecture-following-nsa-pqc-advisory-and-accelerated-2027-ai-lab-timelines/)** 
-  _Thu, 10 Dec 2026 04:50:34 +0000_
+* **[Illinois and Google.org Launch $3 Million Quantum Built in Illinois Talent (QBIT) Workforce Initiative](https://quantumcomputingreport.com/illinois-and-google-org-launch-3-million-quantum-built-in-illinois-talent-qbit-workforce-initiative/)** 
+  _Fri, 11 Dec 2026 03:32:24 +0000_
 
-* **[Phantom Photonics Develops Quantum Sensors for Underwater Detection](https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection/)** 
-  _Thu, 10 Dec 2026 11:25:27 +0000_
+* **[SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027](https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/)** 
+  _Fri, 11 Dec 2026 12:05:16 +0000_
 
-* **[SEALSQ and Texas Instruments Sign Long-Term Technology Agreements](https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements/)** 
-  _Thu, 10 Dec 2026 10:56:33 +0000_
+* **[QuiX Quantum Selected for EuroHPC Quantum Grand Challenge](https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/)** 
+  _Fri, 11 Dec 2026 11:52:47 +0000_
 
-* **[BT, Telefónica Germany and Vodafone Explore Quantum Computing with GSMA Foundry and QCentroid](https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/)** 
-  _Thu, 10 Dec 2026 10:50:24 +0000_
+* **[IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration](https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/)** 
+  _Fri, 11 Dec 2026 11:18:35 +0000_
 
 ---
