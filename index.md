@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 11, 2026
+# 🚀 Daily Tech Pulse: December 12, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[Universal Quantum Joins NEDO-Backed Advanced Packaging Project in Japan With Kyocera and AIST](https://quantumcomputingreport.com/universal-quantum-joins-nedo-backed-advanced-packaging-project-in-japan-with-kyocera-and-aist/)** 
-  _Fri, 11 Dec 2026 04:02:39 +0000_
+* **[University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant for Circular Rydberg Atom Traps and Quantum Simulation](https://quantumcomputingreport.com/university-of-stuttgart-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-for-circular-rydberg-atom-traps-and-quantum-simulation/)** 
+  _Sat, 12 Dec 2026 07:18:25 +0000_
 
-* **[IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade](https://quantumcomputingreport.com/ibm-projects-nearly-5-billion-annual-quantum-book-of-business-by-2030-and-30-billion-revenue-potential-within-a-decade/)** 
-  _Fri, 11 Dec 2026 03:54:59 +0000_
+* **[CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces and Quantum Matter Dynamics](https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/)** 
+  _Sat, 12 Dec 2026 06:47:51 +0000_
 
-* **[Illinois and Google.org Launch $3 Million Quantum Built in Illinois Talent (QBIT) Workforce Initiative](https://quantumcomputingreport.com/illinois-and-google-org-launch-3-million-quantum-built-in-illinois-talent-qbit-workforce-initiative/)** 
-  _Fri, 11 Dec 2026 03:32:24 +0000_
+* **[SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Quantum Monte Carlo Algorithms and AI Foundation Models](https://quantumcomputingreport.com/sissa-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-to-develop-quantum-monte-carlo-algorithms-and-ai-foundation-models/)** 
+  _Sat, 12 Dec 2026 06:38:07 +0000_
 
-* **[SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027](https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/)** 
-  _Fri, 11 Dec 2026 12:05:16 +0000_
+* **[Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/)** 
+  _Fri, 11 Dec 2026 19:30:52 +0000_
 
-* **[QuiX Quantum Selected for EuroHPC Quantum Grand Challenge](https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/)** 
-  _Fri, 11 Dec 2026 11:52:47 +0000_
+* **[Infleqtion Founder Dana Anderson Elected to National Academy of Inventors](https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/)** 
+  _Fri, 11 Dec 2026 15:04:32 +0000_
 
-* **[IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration](https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/)** 
-  _Fri, 11 Dec 2026 11:18:35 +0000_
+* **[Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine](https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/)** 
+  _Fri, 11 Dec 2026 12:59:35 +0000_
 
 ---
