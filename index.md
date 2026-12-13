@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 12, 2026
+# 🚀 Daily Tech Pulse: December 13, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,14 +13,14 @@
 
 ---
 ## Quantum Updates
-* **[University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant for Circular Rydberg Atom Traps and Quantum Simulation](https://quantumcomputingreport.com/university-of-stuttgart-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-for-circular-rydberg-atom-traps-and-quantum-simulation/)** 
-  _Sat, 12 Dec 2026 07:18:25 +0000_
+* **[Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan, Malaysia, and Taiwan](https://quantumcomputingreport.com/maybell-quantum-and-sdt-sign-distribution-and-system-integration-agreement-for-korea-japan-malaysia-and-taiwan/)** 
+  _Sun, 13 Dec 2026 03:26:31 +0000_
 
-* **[CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces and Quantum Matter Dynamics](https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/)** 
-  _Sat, 12 Dec 2026 06:47:51 +0000_
+* **[RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware](https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware/)** 
+  _Sun, 13 Dec 2026 03:01:03 +0000_
 
-* **[SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Quantum Monte Carlo Algorithms and AI Foundation Models](https://quantumcomputingreport.com/sissa-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-to-develop-quantum-monte-carlo-algorithms-and-ai-foundation-models/)** 
-  _Sat, 12 Dec 2026 06:38:07 +0000_
+* **[Classiq and Inserimex Partner With Vietnam Government and Academic Institutions on National Quantum Program](https://quantumcomputingreport.com/classiq-and-inserimex-partner-with-vietnam-government-and-academic-institutions-on-national-quantum-program/)** 
+  _Sun, 13 Dec 2026 02:44:24 +0000_
 
 * **[Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/)** 
   _Fri, 11 Dec 2026 19:30:52 +0000_
