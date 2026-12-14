@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 13, 2026
+# 🚀 Daily Tech Pulse: December 14, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
+* **[Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initiatives and Five Strategic Pillars](https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/)** 
+  _Sun, 13 Dec 2026 04:26:22 +0000_
+
+* **[Researchers Reproduce Google’s 65-Qubit Quantum Echoes Benchmark on a Standard CPU Using Coherent-Core Simulation](https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/)** 
+  _Sun, 13 Dec 2026 04:26:13 +0000_
+
 * **[Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan, Malaysia, and Taiwan](https://quantumcomputingreport.com/maybell-quantum-and-sdt-sign-distribution-and-system-integration-agreement-for-korea-japan-malaysia-and-taiwan/)** 
   _Sun, 13 Dec 2026 03:26:31 +0000_
 
-* **[RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware](https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware/)** 
-  _Sun, 13 Dec 2026 03:01:03 +0000_
+* **[Quobly Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/14/quobly-selected-phase-2-france-proqcima/)** 
+  _Mon, 14 Dec 2026 10:12:14 +0000_
 
-* **[Classiq and Inserimex Partner With Vietnam Government and Academic Institutions on National Quantum Program](https://quantumcomputingreport.com/classiq-and-inserimex-partner-with-vietnam-government-and-academic-institutions-on-national-quantum-program/)** 
-  _Sun, 13 Dec 2026 02:44:24 +0000_
+* **[U.S. Restricts Exports of Critical Quantum Computing Technologies](https://thequantuminsider.com/2026/12/14/u-s-restricts-exports-of-critical-quantum-computing-technologies/)** 
+  _Mon, 14 Dec 2026 08:11:22 +0000_
 
 * **[Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/)** 
   _Fri, 11 Dec 2026 19:30:52 +0000_
-
-* **[Infleqtion Founder Dana Anderson Elected to National Academy of Inventors](https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/)** 
-  _Fri, 11 Dec 2026 15:04:32 +0000_
-
-* **[Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine](https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/)** 
-  _Fri, 11 Dec 2026 12:59:35 +0000_
 
 ---
