@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 14, 2026
+# 🚀 Daily Tech Pulse: December 15, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initiatives and Five Strategic Pillars](https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/)** 
-  _Sun, 13 Dec 2026 04:26:22 +0000_
+* **[NVision Deploys POLARIS Quantum-Enhanced MRI System in Australia and Launches Preclinical Seed Grant Program](https://quantumcomputingreport.com/nvision-deploys-polaris-quantum-enhanced-mri-system-in-australia-and-launches-preclinical-seed-grant-program/)** 
+  _Tue, 15 Dec 2026 17:18:05 +0000_
 
-* **[Researchers Reproduce Google’s 65-Qubit Quantum Echoes Benchmark on a Standard CPU Using Coherent-Core Simulation](https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/)** 
-  _Sun, 13 Dec 2026 04:26:13 +0000_
+* **[Ulm University Quantum Physicists and NVision Co-Founders Fedor Jelezko and Martin Plenio Awarded €2.5 Million ($2.7 Million USD) 2027 Leibniz Prize](https://quantumcomputingreport.com/ulm-university-quantum-physicists-and-nvision-co-founders-fedor-jelezko-and-martin-plenio-awarded-e2-5-million-2-7-million-usd-2027-leibniz-prize/)** 
+  _Tue, 15 Dec 2026 17:17:33 +0000_
 
-* **[Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan, Malaysia, and Taiwan](https://quantumcomputingreport.com/maybell-quantum-and-sdt-sign-distribution-and-system-integration-agreement-for-korea-japan-malaysia-and-taiwan/)** 
-  _Sun, 13 Dec 2026 03:26:31 +0000_
+* **[NVision Quantum Technologies Demonstrates Room-Temperature Optical Spin Readout of Individual Designed Molecules](https://quantumcomputingreport.com/nvision-quantum-technologies-demonstrates-room-temperature-optical-spin-readout-of-individual-designed-molecules/)** 
+  _Tue, 15 Dec 2026 16:19:17 +0000_
 
-* **[Quobly Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/14/quobly-selected-phase-2-france-proqcima/)** 
-  _Mon, 14 Dec 2026 10:12:14 +0000_
+* **[RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds](https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/)** 
+  _Tue, 15 Dec 2026 14:01:11 +0000_
 
-* **[U.S. Restricts Exports of Critical Quantum Computing Technologies](https://thequantuminsider.com/2026/12/14/u-s-restricts-exports-of-critical-quantum-computing-technologies/)** 
-  _Mon, 14 Dec 2026 08:11:22 +0000_
+* **[Quantinuum Invests $40 Million in Monarch Quantum](https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/)** 
+  _Tue, 15 Dec 2026 13:26:14 +0000_
 
-* **[Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme](https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/)** 
-  _Fri, 11 Dec 2026 19:30:52 +0000_
+* **[Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery](https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/)** 
+  _Tue, 15 Dec 2026 12:35:11 +0000_
 
 ---
