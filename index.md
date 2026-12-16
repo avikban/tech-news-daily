@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 15, 2026
+# 🚀 Daily Tech Pulse: December 16, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[NVision Deploys POLARIS Quantum-Enhanced MRI System in Australia and Launches Preclinical Seed Grant Program](https://quantumcomputingreport.com/nvision-deploys-polaris-quantum-enhanced-mri-system-in-australia-and-launches-preclinical-seed-grant-program/)** 
-  _Tue, 15 Dec 2026 17:18:05 +0000_
+* **[Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing](https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing/)** 
+  _Tue, 15 Dec 2026 18:33:17 +0000_
 
-* **[Ulm University Quantum Physicists and NVision Co-Founders Fedor Jelezko and Martin Plenio Awarded €2.5 Million ($2.7 Million USD) 2027 Leibniz Prize](https://quantumcomputingreport.com/ulm-university-quantum-physicists-and-nvision-co-founders-fedor-jelezko-and-martin-plenio-awarded-e2-5-million-2-7-million-usd-2027-leibniz-prize/)** 
-  _Tue, 15 Dec 2026 17:17:33 +0000_
+* **[Telia Finland, Nokia, and QMill Demonstrate Hybrid Quantum-Powered IPsec Encryption on Commercial 5G Base Station](https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/)** 
+  _Tue, 15 Dec 2026 18:17:47 +0000_
 
-* **[NVision Quantum Technologies Demonstrates Room-Temperature Optical Spin Readout of Individual Designed Molecules](https://quantumcomputingreport.com/nvision-quantum-technologies-demonstrates-room-temperature-optical-spin-readout-of-individual-designed-molecules/)** 
-  _Tue, 15 Dec 2026 16:19:17 +0000_
+* **[QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed](https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed/)** 
+  _Tue, 15 Dec 2026 18:00:49 +0000_
 
-* **[RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds](https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/)** 
-  _Tue, 15 Dec 2026 14:01:11 +0000_
+* **[Sparrow Quantum to Lead New Photonic Quantum Test Centre](https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/)** 
+  _Wed, 16 Dec 2026 09:26:38 +0000_
 
-* **[Quantinuum Invests $40 Million in Monarch Quantum](https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/)** 
-  _Tue, 15 Dec 2026 13:26:14 +0000_
+* **[Study: Companies Struggle to Identify Cryptographic Assets](https://thequantuminsider.com/2026/12/16/study-companies-struggle-to-identify-cryptographic-assets/)** 
+  _Wed, 16 Dec 2026 09:04:00 +0000_
 
-* **[Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery](https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/)** 
-  _Tue, 15 Dec 2026 12:35:11 +0000_
+* **[eleQtron establishes Scientific Advisory Board to Advance Scalable Quantum Computing](https://thequantuminsider.com/2026/12/16/eleqtron-appoints-three-experts-scientific-advisory-board/)** 
+  _Wed, 16 Dec 2026 08:00:00 +0000_
 
 ---
