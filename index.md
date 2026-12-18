@@ -1,34 +1,34 @@
-# 🚀 Daily Tech Pulse: December 17, 2026
+# 🚀 Daily Tech Pulse: December 18, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
+* **[Could Hardwired Hardware Pause Frontier AI Development?](https://spectrum.ieee.org/hardwired-pause-ai-frontier-models)** 
+  _Thu, 17 Dec 2026 14:00:01 +0000_
+
 * **[The Future of Transistor Wires Is the Topological Conductor](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors)** 
   _Fri, 04 Dec 2026 18:00:01 +0000_
 
 * **[Glenn Zorpette: The Editor Who Went to See for Himself](https://spectrum.ieee.org/glenn-zorpette-retires)** 
   _Tue, 01 Dec 2026 14:00:01 +0000_
 
-* **[Z2RAM Claims SRAM Memory Speeds at Much Greater Density](https://spectrum.ieee.org/sram-memory-z2ram)** 
-  _Sat, 21 Nov 2026 14:00:02 +0000_
-
 ---
 ## Quantum Updates
-* **[U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies](https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies/)** 
-  _Thu, 17 Dec 2026 01:09:41 +0000_
+* **[Terra Quantum Submits Confidential Form F-4 for $3.5 Billion Business Combination with Axiom Intelligence Acquisition Corp 1](https://quantumcomputingreport.com/terra-quantum-submits-confidential-form-f-4-for-3-5-billion-business-combination-with-axiom-intelligence-acquisition-corp-1/)** 
+  _Thu, 17 Dec 2026 19:47:14 +0000_
 
-* **[QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer](https://quantumcomputingreport.com/quantumct-enters-15-million-purchase-agreement-for-d-wave-dual-rail-gate-model-quantum-computer/)** 
-  _Thu, 17 Dec 2026 00:12:47 +0000_
+* **[ORCA Computing Closes £32 ($40.9M USD) Million Series B, Appoints Graham Cairns as CTO, and Advances ProQure Nonlinear Photonic System](https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/)** 
+  _Thu, 17 Dec 2026 19:09:30 +0000_
 
-* **[Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing](https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing/)** 
-  _Tue, 15 Dec 2026 18:33:17 +0000_
+* **[QphoX Raises €25 Million ($25M USD) Series A for Optical Quantum Interconnects](https://quantumcomputingreport.com/qphox-raises-e25-million-25m-usd-series-a-for-optical-quantum-interconnects/)** 
+  _Thu, 17 Dec 2026 04:21:11 +0000_
 
-* **[PhiWorks Raises $2 Million USD in Pre-Seed Round](https://thequantuminsider.com/2026/12/17/phiworks-raises-2-million-usd-in-pre-seed-round/)** 
-  _Thu, 17 Dec 2026 01:08:00 +0000_
+* **[Chattanooga Quantum Collaborative Launches Quantum Power Prize](https://thequantuminsider.com/2026/12/17/chattanooga-quantum-collaborative-quantum-power-prize/)** 
+  _Thu, 17 Dec 2026 14:31:05 +0000_
 
-* **[Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs](https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/)** 
-  _Wed, 16 Dec 2026 17:27:21 +0000_
+* **[Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates](https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/)** 
+  _Thu, 17 Dec 2026 14:21:47 +0000_
 
-* **[BTQ and DAOU DATA Sign Term Sheet for MIMIQ Distribution in South Korea](https://thequantuminsider.com/2026/12/16/btq-daou-data-term-sheet-mimiq-distribution-south-korea/)** 
-  _Wed, 16 Dec 2026 13:33:28 +0000_
+* **[Northwest Quantum Nexus and PNWER Sign Two-Year Quantum Partnership](https://thequantuminsider.com/2026/12/17/northwest-quantum-nexus-pnwer-two-year-partnership/)** 
+  _Thu, 17 Dec 2026 12:53:58 +0000_
 
 ---
