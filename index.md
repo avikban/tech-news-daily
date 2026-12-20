@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 19, 2026
+# 🚀 Daily Tech Pulse: December 20, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,14 +13,14 @@
 
 ---
 ## Quantum Updates
-* **[PhiWorks Raises $2 Million Pre-Seed Round to Commercialize Rottnest Quantum Kernel](https://quantumcomputingreport.com/phiworks-raises-2-million-pre-seed-round-to-commercialize-rottnest-quantum-kernel/)** 
-  _Sat, 19 Dec 2026 01:36:43 +0000_
+* **[Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats](https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/)** 
+  _Sat, 19 Dec 2026 19:46:39 +0000_
 
-* **[Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum Falcon Chip with Third-Party Control](https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control/)** 
-  _Sat, 19 Dec 2026 00:21:22 +0000_
+* **[Who’s News: Strategic Appointments at Equal1, NVision, eleQtron, UBC Blusson QMI, QuSecure, and Zapata Quantum](https://quantumcomputingreport.com/whos-news-strategic-appointments-at-equal1-nvision-eleqtron-ubc-blusson-qmi-qusecure-and-zapata-quantum/)** 
+  _Sat, 19 Dec 2026 17:22:44 +0000_
 
-* **[Atom Computing Opens Toronto Research and Development Office for Quantum Photonics](https://quantumcomputingreport.com/atom-computing-opens-toronto-research-and-development-office-for-quantum-photonics/)** 
-  _Fri, 18 Dec 2026 22:35:01 +0000_
+* **[KPMG and TRENDONE Publish “Quantum Action is now” Financial Services Study Mapping PQC Compliance and Hybrid Pilot Benchmarks](https://quantumcomputingreport.com/kpmg-and-trendone-publish-quantum-action-is-now-financial-services-study-mapping-pqc-compliance-and-hybrid-pilot-benchmarks/)** 
+  _Sat, 19 Dec 2026 16:40:59 +0000_
 
 * **[EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks](https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/)** 
   _Fri, 18 Dec 2026 19:00:09 +0000_
