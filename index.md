@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 22, 2026
+# 🚀 Daily Tech Pulse: December 23, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[U.S. Department of Energy FY 2027 Open Solicitation Funds Quantum Routing, Materials, Bioimaging, and Nuclear Physics QIS](https://quantumcomputingreport.com/u-s-department-of-energy-fy-2027-open-solicitation-funds-quantum-routing-materials-bioimaging-and-nuclear-physics-qis/)** 
-  _Tue, 22 Dec 2026 00:05:26 +0000_
+* **[448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the World’s First Commercial Quantum Computing Solution](https://quantumcomputingreport.com/448th-supply-chain-management-wing-quantum-research-sciences-and-ibm-achieve-historic-milestone-deployment-of-the-worlds-first-commercial-quantum-computing-solution/)** 
+  _Tue, 22 Dec 2026 23:27:05 +0000_
 
-* **[IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor](https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/)** 
-  _Mon, 21 Dec 2026 23:32:32 +0000_
+* **[Zurich Instruments to Supply ZQCS Control System with Real-Time Branching for 150-Qubit UK ProQure Testbed](https://quantumcomputingreport.com/zurich-instruments-to-supply-zqcs-control-system-with-real-time-branching-for-150-qubit-uk-proqure-testbed/)** 
+  _Tue, 22 Dec 2026 23:26:37 +0000_
 
-* **[SemiQon Licenses Exclusive Rights from VTT to Commercialize Chip-Scale Electrical Cryo-Coolers](https://quantumcomputingreport.com/semiqon-licenses-exclusive-rights-from-vtt-to-commercialize-chip-scale-electrical-cryo-coolers/)** 
-  _Mon, 21 Dec 2026 23:22:40 +0000_
+* **[IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation](https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation/)** 
+  _Tue, 22 Dec 2026 23:19:15 +0000_
 
-* **[Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam](https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/)** 
-  _Mon, 21 Dec 2026 12:55:21 +0000_
+* **[From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions](https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions/)** 
+  _Tue, 22 Dec 2026 13:28:47 +0000_
 
-* **[D-Wave Announces Seven Investor and Industry Events for Q1 2027](https://thequantuminsider.com/2026/12/21/d-wave-seven-investor-industry-events-q1-2027/)** 
-  _Mon, 21 Dec 2026 12:46:31 +0000_
+* **[Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing](https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/)** 
+  _Tue, 22 Dec 2026 13:21:19 +0000_
 
-* **[2026’s 10 Most Popular Quantum Tech Stories on TQI](https://thequantuminsider.com/2026/12/21/2026s-10-most-popular-quantum-tech-stories-on-tqi/)** 
-  _Mon, 21 Dec 2026 11:52:46 +0000_
+* **[Aalto University Secures €16.5 Million for Quantum and Space Research](https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/)** 
+  _Tue, 22 Dec 2026 13:04:23 +0000_
 
 ---
