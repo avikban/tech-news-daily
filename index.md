@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 23, 2026
+# 🚀 Daily Tech Pulse: December 24, 2026
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -22,13 +22,13 @@
 * **[IQM, QMatter, UCL, LRZ, and NVIDIA Run 52-Qubit Iterative QSCI Inside Million-Atom Drug-Target Simulation](https://quantumcomputingreport.com/iqm-qmatter-ucl-lrz-and-nvidia-run-52-qubit-iterative-qsci-inside-million-atom-drug-target-simulation/)** 
   _Tue, 22 Dec 2026 23:19:15 +0000_
 
-* **[From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions](https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions/)** 
-  _Tue, 22 Dec 2026 13:28:47 +0000_
+* **[Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks](https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/)** 
+  _Wed, 23 Dec 2026 15:05:40 +0000_
 
-* **[Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing](https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/)** 
-  _Tue, 22 Dec 2026 13:21:19 +0000_
+* **[TQI’s Top Quantum Industry, Policy and Funding Stories of 2026](https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/)** 
+  _Wed, 23 Dec 2026 09:42:37 +0000_
 
-* **[Aalto University Secures €16.5 Million for Quantum and Space Research](https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/)** 
-  _Tue, 22 Dec 2026 13:04:23 +0000_
+* **[AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins](https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure/)** 
+  _Wed, 23 Dec 2026 07:00:00 +0000_
 
 ---
