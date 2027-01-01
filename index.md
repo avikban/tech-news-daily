@@ -1,4 +1,4 @@
-# 🚀 Daily Tech Pulse: December 31, 2026
+# 🚀 Daily Tech Pulse: January 01, 2027
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
@@ -13,22 +13,22 @@
 
 ---
 ## Quantum Updates
-* **[U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures](https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures/)** 
-  _Thu, 31 Dec 2026 01:12:07 +0000_
+* **[EigenQ Enters Nasdaq as EIGQ Backed by $22.2M Secured Debt, Facing Pre-Revenue Commercialization Hurdles](https://quantumcomputingreport.com/eigenq-enters-nasdaq-as-eigq-backed-by-22-2m-secured-debt-facing-pre-revenue-commercialization-hurdles/)** 
+  _Thu, 31 Dec 2026 12:35:26 +0000_
 
-* **[What Does It Take to Get a Quantum Application into Commercial Production?](https://quantumcomputingreport.com/what-does-it-take-to-get-a-quantum-application-into-commercial-production/)** 
-  _Wed, 30 Dec 2026 23:46:44 +0000_
+* **[Canton Network and Zcash Activate Post-Quantum Digital Signatures on Mainnet](https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet/)** 
+  _Thu, 31 Dec 2026 12:14:47 +0000_
 
-* **[Rigetti 108-Qubit Cepheus-Class System Passes Customer Acceptance at India’s C-DAC](https://quantumcomputingreport.com/rigetti-108-qubit-cepheus-class-system-passes-customer-acceptance-at-indias-c-dac/)** 
-  _Tue, 29 Dec 2026 23:20:12 +0000_
+* **[Taiwan’s AhP-Tech Receives NIST SP 800-90B Validation for Photonic Quantum Entropy Source](https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source/)** 
+  _Thu, 31 Dec 2026 12:04:47 +0000_
 
-* **[The Quantum Insider’s Seven Predictions for 2027](https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/)** 
-  _Wed, 30 Dec 2026 13:14:38 +0000_
+* **[French National Quantum Update: December 2026](https://thequantuminsider.com/2026/12/31/french-national-quantum-update-december-2026/)** 
+  _Thu, 31 Dec 2026 10:01:14 +0000_
 
-* **[European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space](https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/)** 
-  _Wed, 30 Dec 2026 09:53:55 +0000_
+* **[Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network](https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/)** 
+  _Thu, 31 Dec 2026 09:48:45 +0000_
 
-* **[UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative](https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/)** 
-  _Wed, 30 Dec 2026 09:30:12 +0000_
+* **[U.S. Government Offers Join Follow-Up Statement on Post-Quantum Cryptography](https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography/)** 
+  _Thu, 31 Dec 2026 09:36:35 +0000_
 
 ---
