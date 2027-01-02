@@ -1,15 +1,15 @@
-# 🚀 Daily Tech Pulse: January 01, 2027
+# 🚀 Daily Tech Pulse: January 02, 2027
 > Automated news extraction for the Semiconductor & Quantum industries.
 
 ## Semiconductor Updates
+* **[The Trillion-Dollar Dead Heat in R&D Spending](https://spectrum.ieee.org/rd-spending)** 
+  _Fri, 01 Jan 2027 14:00:02 +0000_
+
 * **[11 Engineering Milestones to Expect in 2027](https://spectrum.ieee.org/engineering-milestones-in-2027)** 
   _Wed, 30 Dec 2026 15:00:03 +0000_
 
 * **[AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause](https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations)** 
   _Tue, 29 Dec 2026 23:09:36 +0000_
-
-* **[The Top 5 Semiconductor Stories of 2026](https://spectrum.ieee.org/top-semiconductor-news-2026)** 
-  _Mon, 28 Dec 2026 14:00:02 +0000_
 
 ---
 ## Quantum Updates
